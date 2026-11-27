@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,227 +10,265 @@
 
 <style>
 :root {
-  --gold: #d4af37;
-  --dark: #080808;
-  --light: #f5f0df;
+  --gold:#d4af37;
+  --dark:#080808;
+  --light:#f5f0df;
 }
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  scroll-behavior: smooth;
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
 }
 body {
-  background: var(--dark);
-  color: var(--light);
-  font-family: 'Montserrat', sans-serif;
+  background:var(--dark);
+  color:var(--light);
+  font-family:'Montserrat',sans-serif;
 }
 body.tamil {
-  font-family: 'Noto Sans Tamil', sans-serif;
+  font-family:'Noto Sans Tamil',sans-serif;
 }
 header {
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  background: rgba(0,0,0,.96);
-  border-bottom: 1px solid rgba(212,175,55,.4);
-  padding: 15px 6%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 12px;
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:rgba(0,0,0,.97);
+  border-bottom:1px solid rgba(212,175,55,.4);
+  padding:15px 5%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:15px;
 }
 .logo {
-  color: var(--gold);
-  font-family: 'Cinzel', serif;
-  font-size: 21px;
-  font-weight: 700;
+  color:var(--gold);
+  font-family:'Cinzel',serif;
+  font-size:19px;
+  font-weight:700;
 }
 nav {
-  display: flex;
-  gap: 18px;
-  flex-wrap: wrap;
+  display:flex;
+  gap:17px;
+  flex-wrap:wrap;
 }
 nav a {
-  color: white;
-  text-decoration: none;
-  font-size: 12px;
+  color:white;
+  text-decoration:none;
+  font-size:12px;
 }
-nav a:hover { color: var(--gold); }
+nav a:hover {color:var(--gold);}
 .lang {
-  background: transparent;
-  border: 1px solid var(--gold);
-  color: var(--gold);
-  padding: 8px 12px;
-  cursor: pointer;
+  background:transparent;
+  border:1px solid var(--gold);
+  color:var(--gold);
+  padding:9px 14px;
+  cursor:pointer;
 }
 .hero {
-  min-height: 82vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 50px 20px;
+  min-height:82vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:50px 20px;
   background:
-    linear-gradient(rgba(0,0,0,.76),rgba(0,0,0,.85)),
-    url('https://raw.githubusercontent.com/sakthizzoffl/ZYRA-CATERINGS/main/a95dfe9c91b4c03ba991259549e8724f.jpg') center/cover;
+  linear-gradient(rgba(0,0,0,.72),rgba(0,0,0,.86)),
+  url('https://raw.githubusercontent.com/sakthizzoffl/ZYRA-CATERINGS/main/a95dfe9c91b4c03ba991259549e8724f.jpg') center/cover;
 }
 .hero h1 {
-  color: var(--gold);
-  font-family: 'Cinzel', serif;
-  font-size: clamp(30px,6vw,55px);
-  margin-bottom: 18px;
+  color:var(--gold);
+  font-family:'Cinzel',serif;
+  font-size:clamp(30px,6vw,55px);
+  line-height:1.3;
+  margin-bottom:18px;
 }
 .hero p {
-  font-size: 15px;
-  line-height: 1.8;
+  font-size:15px;
+  line-height:1.9;
 }
-.hero a, .btn {
-  display: inline-block;
-  margin-top: 25px;
-  padding: 13px 25px;
-  background: var(--gold);
-  color: black;
-  text-decoration: none;
-  border: none;
-  font-weight: 600;
-  cursor: pointer;
+.btn {
+  display:inline-block;
+  margin-top:25px;
+  padding:13px 25px;
+  background:var(--gold);
+  color:black;
+  text-decoration:none;
+  font-weight:600;
 }
-section {
-  padding: 65px 7%;
-}
+section {padding:65px 7%;}
 .section-title {
-  text-align: center;
-  color: var(--gold);
-  font-family: 'Cinzel', serif;
-  font-size: 28px;
-  margin-bottom: 15px;
+  text-align:center;
+  color:var(--gold);
+  font-family:'Cinzel',serif;
+  font-size:28px;
+  margin-bottom:15px;
 }
 .section-sub {
-  text-align: center;
-  color: #ccc;
-  font-size: 13px;
-  margin-bottom: 35px;
-  line-height: 1.8;
+  text-align:center;
+  color:#ccc;
+  font-size:13px;
+  margin-bottom:35px;
+  line-height:1.9;
 }
 .about {
-  text-align: center;
-  max-width: 850px;
-  margin: auto;
-  line-height: 1.9;
-  color: #ddd;
+  max-width:850px;
+  margin:auto;
+  text-align:center;
+  color:#ddd;
+  line-height:2;
+  font-size:14px;
 }
 .cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
-  gap: 22px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:22px;
 }
 .card {
-  background: #111;
-  border: 1px solid rgba(212,175,55,.35);
-  overflow: hidden;
-  transition: .3s;
+  background:#111;
+  border:1px solid rgba(212,175,55,.35);
+  overflow:hidden;
+  transition:.3s;
 }
 .card:hover {
-  transform: translateY(-5px);
-  border-color: var(--gold);
+  transform:translateY(-5px);
+  border-color:var(--gold);
 }
 .card img {
-  width: 100%;
-  height: 190px;
-  object-fit: cover;
+  width:100%;
+  height:190px;
+  object-fit:cover;
+  display:block;
 }
 .card-content {
-  padding: 20px;
-  text-align: center;
+  padding:20px;
+  text-align:center;
 }
 .card h3 {
-  color: var(--gold);
-  font-size: 16px;
-  margin-bottom: 10px;
+  color:var(--gold);
+  font-size:16px;
+  margin-bottom:10px;
 }
 .card p {
-  color: #ccc;
-  font-size: 12px;
-  line-height: 1.8;
+  color:#ccc;
+  font-size:12px;
+  line-height:1.9;
 }
 .service-list {
-  max-width: 850px;
-  margin: auto;
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
-  gap: 12px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:12px;
+  max-width:900px;
+  margin:auto;
 }
 .service-item {
-  background: #111;
-  border: 1px solid #574719;
-  padding: 16px;
-  color: #eee;
-  font-size: 13px;
+  background:#111;
+  border:1px solid #574719;
+  padding:16px;
+  color:#eee;
+  font-size:13px;
 }
-.service-item span {
-  color: var(--gold);
-}
+.service-item span:first-child {color:var(--gold);}
+.booking-section {background:#0d0d0d;}
 .booking-wrap {
-  max-width: 750px;
-  margin: auto;
-  background: #111;
-  border: 1px solid rgba(212,175,55,.5);
-  padding: 25px;
+  max-width:760px;
+  margin:auto;
+  background:#111;
+  border:1px solid rgba(212,175,55,.5);
+  padding:25px;
 }
+.booking-wrap + .booking-wrap {margin-top:35px;}
 .booking-wrap h3 {
-  color: var(--gold);
-  text-align: center;
-  margin-bottom: 20px;
-  font-family: 'Cinzel',serif;
+  color:var(--gold);
+  text-align:center;
+  margin-bottom:22px;
+  font-family:'Cinzel',serif;
+  font-size:20px;
 }
-form {
-  display: grid;
-  gap: 13px;
+form {display:grid;gap:14px;}
+input,select,textarea {
+  width:100%;
+  padding:13px;
+  background:#080808;
+  color:white;
+  border:1px solid #665421;
+  outline:none;
+  font-family:inherit;
+  font-size:13px;
+  border-radius:0;
 }
-input, select, textarea {
-  width: 100%;
-  padding: 13px;
-  background: #080808;
-  color: white;
-  border: 1px solid #665421;
-  outline: none;
-  font-family: inherit;
+input:focus,select:focus,textarea:focus {
+  border-color:var(--gold);
 }
 textarea {
-  min-height: 90px;
-  resize: vertical;
-}
-input:focus, select:focus, textarea:focus {
-  border-color: var(--gold);
+  min-height:90px;
+  resize:vertical;
 }
 form button {
-  padding: 14px;
-  background: var(--gold);
-  color: #000;
-  border: none;
-  font-weight: 700;
-  cursor: pointer;
+  padding:14px;
+  background:var(--gold);
+  color:#000;
+  border:none;
+  font-weight:700;
+  cursor:pointer;
 }
-.booking-section {
-  background: #0d0d0d;
+.form-label {
+  color:var(--gold);
+  font-size:13px;
+  font-weight:600;
+  margin-bottom:3px;
+}
+.checkbox-box {
+  border:1px solid #665421;
+  padding:18px;
+  background:#080808;
+}
+.checkbox-title {
+  color:var(--gold);
+  font-size:14px;
+  margin-bottom:16px;
+}
+.checkbox-grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:15px 12px;
+}
+.check-option {
+  display:flex;
+  align-items:flex-start;
+  gap:9px;
+  color:#eee;
+  font-size:12px;
+  line-height:1.6;
+  cursor:pointer;
+}
+.check-option input {
+  width:16px;
+  height:16px;
+  min-width:16px;
+  margin-top:2px;
+  accent-color:var(--gold);
+  cursor:pointer;
 }
 footer {
-  text-align: center;
-  padding: 30px 15px;
-  border-top: 1px solid #574719;
-  color: #aaa;
-  font-size: 12px;
-  line-height: 2;
+  text-align:center;
+  padding:30px 15px;
+  border-top:1px solid #574719;
+  color:#aaa;
+  font-size:12px;
+  line-height:2.2;
 }
-footer strong { color: var(--gold); }
-@media(max-width:600px) {
-  header { justify-content: center; }
-  nav { justify-content: center; }
-  .hero { min-height: 70vh; }
-  section { padding: 50px 5%; }
-  .booking-wrap { padding: 18px; }
+footer strong {color:var(--gold);}
+@media(max-width:650px) {
+  header {justify-content:center;}
+  nav {justify-content:center;}
+  .hero {min-height:70vh;}
+  section {padding:50px 5%;}
+  .booking-wrap {padding:18px;}
+}
+@media(max-width:380px) {
+  .checkbox-grid {grid-template-columns:1fr;}
+  .logo {font-size:16px;}
 }
 </style>
 </head>
@@ -238,6 +277,7 @@ footer strong { color: var(--gold); }
 
 <header>
   <div class="logo">ZYRA CATERINGS & EVENTS</div>
+
   <nav>
     <a href="#home" data-en="Home" data-ta="முகப்பு">Home</a>
     <a href="#about" data-en="About" data-ta="எங்களைப் பற்றி">About</a>
@@ -245,168 +285,462 @@ footer strong { color: var(--gold); }
     <a href="#events" data-en="Events" data-ta="நிகழ்ச்சிகள்">Events</a>
     <a href="#booking" data-en="Booking" data-ta="முன்பதிவு">Booking</a>
   </nav>
-  <button class="lang" onclick="toggleLanguage()" id="langBtn">தமிழ்</button>
+
+  <button class="lang" id="langBtn" onclick="toggleLanguage()">தமிழ்</button>
 </header>
+
+<!-- HOME -->
 
 <div class="hero" id="home">
   <div>
     <h1>ZYRA CATERINGS<br>& EVENTS</h1>
-    <p data-en="Every Occasion, Elegantly Served." data-ta="ஒவ்வொரு நிகழ்ச்சிக்கும் சிறப்பான சேவை.">
+
+    <p data-en="Every Occasion, Elegantly Served."
+       data-ta="ஒவ்வொரு நிகழ்ச்சிக்கும் சிறப்பான சேவை.">
       Every Occasion, Elegantly Served.
     </p>
-    <a href="#booking" data-en="Book Your Event" data-ta="முன்பதிவு செய்யுங்கள்">Book Your Event</a>
+
+    <a href="#booking" class="btn"
+       data-en="Book Your Event"
+       data-ta="முன்பதிவு செய்யுங்கள்">
+      Book Your Event
+    </a>
   </div>
 </div>
 
+<!-- ABOUT -->
+
 <section id="about">
-  <h2 class="section-title" data-en="Welcome to Zyra" data-ta="ZYRA-விற்கு வரவேற்கிறோம்">Welcome to Zyra</h2>
+  <h2 class="section-title"
+      data-en="Welcome to Zyra"
+      data-ta="ZYRA-விற்கு வரவேற்கிறோம்">
+    Welcome to Zyra
+  </h2>
+
   <p class="about"
-  data-en="We provide catering supply and serving services along with event management coordination for all types of occasions. From small family functions to large celebrations, we coordinate with professional service providers to make your event organised and memorable."
-  data-ta="அனைத்து வகையான நிகழ்ச்சிகளுக்கும் கேட்டரிங் பொருட்கள் வழங்குதல், பரிமாறுதல் மற்றும் நிகழ்ச்சி மேலாண்மை ஒருங்கிணைப்பு சேவைகளை வழங்குகிறோம். சிறிய குடும்ப நிகழ்ச்சிகள் முதல் பெரிய விழாக்கள் வரை, அனுபவமுள்ள சேவை வழங்குநர்களுடன் இணைந்து உங்கள் நிகழ்ச்சியை சிறப்பாக ஒருங்கிணைக்கிறோம்.">
-  We provide catering supply and serving services along with event management coordination for all types of occasions. From small family functions to large celebrations, we coordinate with professional service providers to make your event organised and memorable.
+     data-en="We provide catering supply and serving services along with event management coordination for all types of occasions. From small family functions to large celebrations, we coordinate with professional service providers to organise your event."
+     data-ta="அனைத்து வகையான நிகழ்ச்சிகளுக்கும் கேட்டரிங் பொருட்கள் வழங்குதல், பரிமாறுதல் மற்றும் நிகழ்ச்சி மேலாண்மை ஒருங்கிணைப்பு சேவைகளை வழங்குகிறோம். சிறிய குடும்ப நிகழ்ச்சிகள் முதல் பெரிய விழாக்கள் வரை, தொழில்முறை சேவை வழங்குநர்களுடன் இணைந்து உங்கள் நிகழ்ச்சியை ஒருங்கிணைக்கிறோம்.">
+    We provide catering supply and serving services along with event management coordination for all types of occasions. From small family functions to large celebrations, we coordinate with professional service providers to organise your event.
   </p>
 </section>
 
+<!-- CATERING -->
+
 <section id="catering">
-  <h2 class="section-title" data-en="Catering Services" data-ta="கேட்டரிங் சேவைகள்">Catering Services</h2>
+  <h2 class="section-title"
+      data-en="Catering Services"
+      data-ta="கேட்டரிங் சேவைகள்">
+    Catering Services
+  </h2>
+
   <p class="section-sub"
-  data-en="Supply and Serving Only • No Cooking or Food Preparation"
-  data-ta="பொருட்கள் வழங்குதல் மற்றும் பரிமாறுதல் மட்டும் • சமையல் கிடையாது">
-  Supply and Serving Only • No Cooking or Food Preparation
+     data-en="Supply and Serving Only • No Cooking or Food Preparation"
+     data-ta="பொருட்கள் வழங்குதல் மற்றும் பரிமாறுதல் மட்டும் • சமையல் கிடையாது">
+    Supply and Serving Only • No Cooking or Food Preparation
   </p>
 
   <div class="cards">
+
     <div class="card">
-      <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=800" alt="Wedding dining">
+      <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=900"
+           alt="Wedding catering">
       <div class="card-content">
         <h3 data-en="Wedding Events" data-ta="திருமண நிகழ்ச்சிகள்">Wedding Events</h3>
         <p data-en="Catering supply and serving arrangements for weddings."
-        data-ta="திருமண நிகழ்ச்சிகளுக்கான கேட்டரிங் பொருட்கள் மற்றும் பரிமாறுதல் ஏற்பாடுகள்.">Catering supply and serving arrangements for weddings.</p>
+           data-ta="திருமண நிகழ்ச்சிகளுக்கான கேட்டரிங் பொருட்கள் மற்றும் பரிமாறுதல் ஏற்பாடுகள்.">
+          Catering supply and serving arrangements for weddings.
+        </p>
       </div>
     </div>
 
     <div class="card">
-      <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800" alt="Reception">
+      <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=900"
+           alt="Reception">
       <div class="card-content">
         <h3 data-en="Receptions" data-ta="வரவேற்பு நிகழ்ச்சிகள்">Receptions</h3>
         <p data-en="Dining and buffet serving support for receptions."
-        data-ta="வரவேற்பு நிகழ்ச்சிகளுக்கான உணவு பரிமாறுதல் ஏற்பாடுகள்.">Dining and buffet serving support for receptions.</p>
+           data-ta="வரவேற்பு நிகழ்ச்சிகளுக்கான உணவு பரிமாறுதல் ஏற்பாடுகள்.">
+          Dining and buffet serving support for receptions.
+        </p>
       </div>
     </div>
 
     <div class="card">
-      <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=800" alt="Birthday">
+      <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=900"
+           alt="Birthday event">
       <div class="card-content">
         <h3 data-en="Birthday Events" data-ta="பிறந்தநாள் நிகழ்ச்சிகள்">Birthday Events</h3>
         <p data-en="Serving arrangements for birthday celebrations."
-        data-ta="பிறந்தநாள் விழாக்களுக்கான பரிமாறுதல் ஏற்பாடுகள்.">Serving arrangements for birthday celebrations.</p>
+           data-ta="பிறந்தநாள் விழாக்களுக்கான பரிமாறுதல் ஏற்பாடுகள்.">
+          Serving arrangements for birthday celebrations.
+        </p>
       </div>
     </div>
 
     <div class="card">
-      <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=800" alt="Special occasion">
+      <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=900"
+           alt="Special occasion">
       <div class="card-content">
         <h3 data-en="Special Occasions" data-ta="சிறப்பு நிகழ்ச்சிகள்">Special Occasions</h3>
         <p data-en="Service support for family and special functions."
-        data-ta="குடும்ப மற்றும் சிறப்பு நிகழ்ச்சிகளுக்கான சேவை ஏற்பாடுகள்.">Service support for family and special functions.</p>
+           data-ta="குடும்ப மற்றும் சிறப்பு நிகழ்ச்சிகளுக்கான சேவை ஏற்பாடுகள்.">
+          Service support for family and special functions.
+        </p>
       </div>
     </div>
 
     <div class="card">
-      <img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?w=800" alt="Event service">
+      <img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?w=900"
+           alt="Catering service">
       <div class="card-content">
         <h3 data-en="A–Z Services" data-ta="A–Z சேவைகள்">A–Z Services</h3>
-        <p data-en="Coordinated event support according to your requirements."
-        data-ta="உங்கள் தேவைகளுக்கு ஏற்ப நிகழ்ச்சி சேவைகள் ஒருங்கிணைப்பு.">Coordinated event support according to your requirements.</p>
+        <p data-en="Coordinated service support according to your requirements."
+           data-ta="உங்கள் தேவைகளுக்கு ஏற்ப சேவை ஏற்பாடுகள்.">
+          Coordinated service support according to your requirements.
+        </p>
       </div>
     </div>
+
   </div>
 </section>
+
+<!-- EVENT MANAGEMENT -->
 
 <section id="events">
-  <h2 class="section-title" data-en="Event Management" data-ta="நிகழ்ச்சி மேலாண்மை">Event Management</h2>
+  <h2 class="section-title"
+      data-en="Event Management"
+      data-ta="நிகழ்ச்சி மேலாண்மை">
+    Event Management
+  </h2>
+
   <p class="section-sub"
-  data-en="We coordinate with professional vendors for small and large events."
-  data-ta="சிறிய மற்றும் பெரிய நிகழ்ச்சிகளுக்கு தொழில்முறை சேவை வழங்குநர்களுடன் ஒருங்கிணைக்கிறோம்.">
-  We coordinate with professional vendors for small and large events.
+     data-en="From small family functions to grand celebrations, we coordinate the services you need."
+     data-ta="சிறிய குடும்ப நிகழ்ச்சிகள் முதல் பெரிய விழாக்கள் வரை, உங்களுக்குத் தேவையான சேவைகளை ஒருங்கிணைக்கிறோம்.">
+    From small family functions to grand celebrations, we coordinate the services you need.
   </p>
+
+  <!-- EVENT IMAGES -->
+
+  <div class="cards">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=900"
+           alt="Wedding decoration">
+      <div class="card-content">
+        <h3 data-en="Wedding Decoration" data-ta="திருமண அலங்காரம்">Wedding Decoration</h3>
+        <p data-en="Decoration arrangements for wedding occasions."
+           data-ta="திருமண நிகழ்ச்சிகளுக்கான அலங்கார ஏற்பாடுகள்.">
+          Decoration arrangements for wedding occasions.
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=900"
+           alt="Event photography">
+      <div class="card-content">
+        <h3 data-en="Photography & Videography" data-ta="புகைப்படம் மற்றும் வீடியோ பதிவு">Photography & Videography</h3>
+        <p data-en="Photography and video coverage coordination."
+           data-ta="புகைப்படம் மற்றும் வீடியோ பதிவு சேவை ஒருங்கிணைப்பு.">
+          Photography and video coverage coordination.
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=900"
+           alt="Stage lighting">
+      <div class="card-content">
+        <h3 data-en="Sound & Lighting" data-ta="ஒலி மற்றும் விளக்கு அமைப்பு">Sound & Lighting</h3>
+        <p data-en="Sound system and lighting arrangements."
+           data-ta="ஒலி அமைப்பு மற்றும் விளக்கு ஏற்பாடுகள்.">
+          Sound system and lighting arrangements.
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1478146896981-b80fe463b330?w=900"
+           alt="Event table setup">
+      <div class="card-content">
+        <h3 data-en="Event Setup" data-ta="நிகழ்ச்சி அமைப்பு">Event Setup</h3>
+        <p data-en="Tent, seating and venue setup coordination."
+           data-ta="பந்தல், இருக்கைகள் மற்றும் நிகழ்ச்சி இட ஏற்பாடுகள்.">
+          Tent, seating and venue setup coordination.
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0e4a6?w=900"
+           alt="Floral decoration">
+      <div class="card-content">
+        <h3 data-en="Floral Arrangements" data-ta="மலர் அலங்காரம்">Floral Arrangements</h3>
+        <p data-en="Flower decoration and bouquet arrangements."
+           data-ta="மலர் அலங்காரம் மற்றும் பூங்கொத்து ஏற்பாடுகள்.">
+          Flower decoration and bouquet arrangements.
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+  <h2 class="section-title" style="margin-top:55px;font-size:23px"
+      data-en="Our Event Services"
+      data-ta="எங்கள் நிகழ்ச்சி சேவைகள்">
+    Our Event Services
+  </h2>
 
   <div class="service-list">
-    <div class="service-item"><span>✦</span> <span data-en="Wedding & Event Decoration" data-ta="திருமண மற்றும் நிகழ்ச்சி அலங்காரம்">Wedding & Event Decoration</span></div>
-    <div class="service-item"><span>✦</span> <span data-en="Photography & Videography" data-ta="புகைப்படம் மற்றும் வீடியோ பதிவு">Photography & Videography</span></div>
-    <div class="service-item"><span>✦</span> <span data-en="Sound & Lighting Arrangements" data-ta="ஒலி மற்றும் விளக்கு ஏற்பாடுகள்">Sound & Lighting Arrangements</span></div>
-    <div class="service-item"><span>✦</span> <span data-en="Tent & Shamiana Arrangements" data-ta="பந்தல் மற்றும் ஷாமியானா ஏற்பாடுகள்">Tent & Shamiana Arrangements</span></div>
-    <div class="service-item"><span>✦</span> <span data-en="Chairs & Tables" data-ta="நாற்காலிகள் மற்றும் மேசைகள்">Chairs & Tables</span></div>
-    <div class="service-item"><span>✦</span> <span data-en="Venue Arrangements" data-ta="நிகழ்ச்சி இட ஏற்பாடுகள்">Venue Arrangements</span></div>
-    <div class="service-item"><span>✦</span> <span data-en="Return Gifts" data-ta="திரும்பப் பரிசுகள்">Return Gifts</span></div>
-    <div class="service-item"><span>✦</span> <span data-en="Bouquets & Floral Arrangements" data-ta="பூங்கொத்துகள் மற்றும் மலர் ஏற்பாடுகள்">Bouquets & Floral Arrangements</span></div>
-    <div class="service-item"><span>✦</span> <span data-en="Invitation Printing" data-ta="அழைப்பிதழ் அச்சிடுதல்">Invitation Printing</span></div>
+
+    <div class="service-item">✦ <span data-en="Wedding & Event Decoration" data-ta="திருமண மற்றும் நிகழ்ச்சி அலங்காரம்">Wedding & Event Decoration</span></div>
+    <div class="service-item">✦ <span data-en="Photography" data-ta="புகைப்படம்">Photography</span></div>
+    <div class="service-item">✦ <span data-en="Videography" data-ta="வீடியோ பதிவு">Videography</span></div>
+    <div class="service-item">✦ <span data-en="Sound System" data-ta="ஒலி அமைப்பு">Sound System</span></div>
+    <div class="service-item">✦ <span data-en="Lighting Arrangements" data-ta="விளக்கு அலங்காரம்">Lighting Arrangements</span></div>
+    <div class="service-item">✦ <span data-en="Tent & Shamiana" data-ta="பந்தல் மற்றும் ஷாமியானா">Tent & Shamiana</span></div>
+    <div class="service-item">✦ <span data-en="Chairs & Tables" data-ta="நாற்காலிகள் மற்றும் மேசைகள்">Chairs & Tables</span></div>
+    <div class="service-item">✦ <span data-en="Stage Setup" data-ta="மேடை அமைப்பு">Stage Setup</span></div>
+    <div class="service-item">✦ <span data-en="Venue Arrangements" data-ta="நிகழ்ச்சி இட ஏற்பாடுகள்">Venue Arrangements</span></div>
+    <div class="service-item">✦ <span data-en="Flower Decoration" data-ta="மலர் அலங்காரம்">Flower Decoration</span></div>
+    <div class="service-item">✦ <span data-en="Invitation Printing" data-ta="அழைப்பிதழ் அச்சிடுதல்">Invitation Printing</span></div>
+    <div class="service-item">✦ <span data-en="Return Gifts" data-ta="திரும்பப் பரிசுகள்">Return Gifts</span></div>
+
   </div>
 </section>
+
+<!-- BOOKING -->
 
 <section class="booking-section" id="booking">
-  <h2 class="section-title" data-en="Booking & Enquiry" data-ta="முன்பதிவு மற்றும் விசாரணை">Booking & Enquiry</h2>
-  <p class="section-sub" data-en="Choose your service and send your enquiry through WhatsApp."
-  data-ta="உங்களுக்குத் தேவையான சேவையைத் தேர்ந்தெடுத்து WhatsApp மூலம் விசாரிக்கவும்.">
-  Choose your service and send your enquiry through WhatsApp.
+
+  <h2 class="section-title"
+      data-en="Booking & Enquiry"
+      data-ta="முன்பதிவு மற்றும் விசாரணை">
+    Booking & Enquiry
+  </h2>
+
+  <p class="section-sub"
+     data-en="Choose your service and send your enquiry through WhatsApp."
+     data-ta="உங்களுக்குத் தேவையான சேவையைத் தேர்ந்தெடுத்து WhatsApp மூலம் விசாரிக்கவும்.">
+    Choose your service and send your enquiry through WhatsApp.
   </p>
 
+  <!-- CATERING BOOKING -->
+
   <div class="booking-wrap">
-    <h3 data-en="Catering Booking" data-ta="கேட்டரிங் முன்பதிவு">Catering Booking</h3>
-    <form onsubmit="sendCatering(event)">
-      <input id="cName" type="text" placeholder="Your Name" required>
-      <input id="cPhone" type="tel" placeholder="Mobile Number" required>
+
+    <h3 data-en="Catering Booking" data-ta="கேட்டரிங் முன்பதிவு">
+      Catering Booking
+    </h3>
+
+    <form id="cateringForm" onsubmit="sendCatering(event)">
+
+      <input id="cName" type="text"
+             data-placeholder-en="Your Name"
+             data-placeholder-ta="உங்கள் பெயர்"
+             placeholder="Your Name" required>
+
+      <input id="cPhone" type="tel"
+             data-placeholder-en="Mobile Number"
+             data-placeholder-ta="கைபேசி எண்"
+             placeholder="Mobile Number" required>
+
       <select id="cType" required>
         <option value="" data-en="Select Event Type" data-ta="நிகழ்ச்சி வகையைத் தேர்வு செய்யவும்">Select Event Type</option>
-        <option>Wedding</option>
-        <option>Reception</option>
-        <option>Birthday</option>
-        <option>Other</option>
+        <option value="Wedding">Wedding / திருமணம்</option>
+        <option value="Reception">Reception / வரவேற்பு</option>
+        <option value="Birthday">Birthday / பிறந்தநாள்</option>
+        <option value="Other">Other / மற்றவை</option>
       </select>
+
       <input id="cDate" type="date" required>
-      <input id="cGuests" type="number" placeholder="Approximate Guest Count" required>
-      <input id="cLocation" type="text" placeholder="Event Location" required>
+
+      <input id="cGuests" type="number"
+             data-placeholder-en="Approximate Guest Count"
+             data-placeholder-ta="விருந்தினர்களின் எண்ணிக்கை"
+             placeholder="Approximate Guest Count" required>
+
+      <input id="cLocation" type="text"
+             data-placeholder-en="Event Location"
+             data-placeholder-ta="நிகழ்ச்சி நடைபெறும் இடம்"
+             placeholder="Event Location" required>
+
       <select id="cService" required>
         <option value="" data-en="Select Service" data-ta="சேவையைத் தேர்வு செய்யவும்">Select Service</option>
-        <option>Dining Serve</option>
-        <option>Buffet</option>
-        <option>Both</option>
+        <option value="Dining Serve">Dining Serve</option>
+        <option value="Buffet">Buffet</option>
+        <option value="Both">Both</option>
       </select>
-      <textarea id="cNote" placeholder="Additional Requirements"></textarea>
-      <button type="submit" data-en="Send Catering Enquiry" data-ta="கேட்டரிங் விசாரணையை அனுப்பவும்">Send Catering Enquiry</button>
+
+      <textarea id="cNote"
+        data-placeholder-en="Additional Requirements"
+        data-placeholder-ta="கூடுதல் தேவைகள்"
+        placeholder="Additional Requirements"></textarea>
+
+      <button type="submit"
+        data-en="Send Catering Enquiry"
+        data-ta="கேட்டரிங் விசாரணையை அனுப்பவும்">
+        Send Catering Enquiry
+      </button>
+
     </form>
   </div>
 
-  <div class="booking-wrap" style="margin-top:35px">
-    <h3 data-en="Event Management Booking" data-ta="நிகழ்ச்சி மேலாண்மை முன்பதிவு">Event Management Booking</h3>
-    <form onsubmit="sendEvent(event)">
-      <input id="eName" type="text" placeholder="Your Name" required>
-      <input id="ePhone" type="tel" placeholder="Mobile Number" required>
+  <!-- EVENT MANAGEMENT BOOKING -->
+
+  <div class="booking-wrap">
+
+    <h3 data-en="Event Management Booking"
+        data-ta="நிகழ்ச்சி மேலாண்மை முன்பதிவு">
+      Event Management Booking
+    </h3>
+
+    <form id="eventForm" onsubmit="sendEvent(event)">
+
+      <input id="eName" type="text"
+        data-placeholder-en="Your Name"
+        data-placeholder-ta="உங்கள் பெயர்"
+        placeholder="Your Name" required>
+
+      <input id="ePhone" type="tel"
+        data-placeholder-en="Mobile Number"
+        data-placeholder-ta="கைபேசி எண்"
+        placeholder="Mobile Number" required>
+
+      <select id="eSize" required>
+        <option value="" data-en="Select Event Size" data-ta="நிகழ்ச்சியின் அளவைத் தேர்வு செய்யவும்">Select Event Size</option>
+        <option value="Small Event" data-en="Small Event" data-ta="சிறிய நிகழ்ச்சி">Small Event</option>
+        <option value="Big Event" data-en="Big Event" data-ta="பெரிய நிகழ்ச்சி">Big Event</option>
+      </select>
+
       <select id="eType" required>
         <option value="" data-en="Select Event Type" data-ta="நிகழ்ச்சி வகையைத் தேர்வு செய்யவும்">Select Event Type</option>
-        <option>Wedding</option>
-        <option>Reception</option>
-        <option>Birthday</option>
-        <option>Engagement</option>
-        <option>Other</option>
+        <option value="Wedding" data-en="Wedding" data-ta="திருமணம்">Wedding</option>
+        <option value="Reception" data-en="Reception" data-ta="வரவேற்பு">Reception</option>
+        <option value="Birthday" data-en="Birthday" data-ta="பிறந்தநாள்">Birthday</option>
+        <option value="Engagement" data-en="Engagement" data-ta="நிச்சயதார்த்தம்">Engagement</option>
+        <option value="Other" data-en="Other" data-ta="மற்றவை">Other</option>
       </select>
+
       <input id="eDate" type="date" required>
-      <input id="eGuests" type="number" placeholder="Approximate Guest Count" required>
-      <input id="eLocation" type="text" placeholder="Event Location" required>
-      <textarea id="eServices" placeholder="Services Required"></textarea>
-      <textarea id="eNote" placeholder="Additional Requirements"></textarea>
-      <button type="submit" data-en="Send Event Enquiry" data-ta="நிகழ்ச்சி விசாரணையை அனுப்பவும்">Send Event Enquiry</button>
+
+      <input id="eGuests" type="number"
+        data-placeholder-en="Approximate Guest Count"
+        data-placeholder-ta="விருந்தினர்களின் எண்ணிக்கை"
+        placeholder="Approximate Guest Count" required>
+
+      <input id="eLocation" type="text"
+        data-placeholder-en="Event Location"
+        data-placeholder-ta="நிகழ்ச்சி நடைபெறும் இடம்"
+        placeholder="Event Location" required>
+
+      <div class="checkbox-box">
+
+        <h4 class="checkbox-title"
+            data-en="Select Required Services"
+            data-ta="தேவையான சேவைகளைத் தேர்வு செய்யவும்">
+          Select Required Services
+        </h4>
+
+        <div class="checkbox-grid">
+
+          <label class="check-option">
+            <input type="checkbox" name="eventServices" value="Wedding & Event Decoration">
+            <span data-en="Wedding & Event Decoration" data-ta="திருமண மற்றும் நிகழ்ச்சி அலங்காரம்">Wedding & Event Decoration</span>
+          </label>
+
+          <label class="check-option">
+            <input type="checkbox" name="eventServices" value="Photography">
+            <span data-en="Photography" data-ta="புகைப்படம்">Photography</span>
+          </label>
+
+          <label class="check-option">
+            <input type="checkbox" name="eventServices" value="Videography">
+            <span data-en="Videography" data-ta="வீடியோ பதிவு">Videography</span>
+          </label>
+
+          <label class="check-option">
+            <input type="checkbox" name="eventServices" value="Sound System">
+            <span data-en="Sound System" data-ta="ஒலி அமைப்பு">Sound System</span>
+          </label>
+
+          <label class="check-option">
+            <input type="checkbox" name="eventServices" value="Lighting Arrangements">
+            <span data-en="Lighting Arrangements" data-ta="விளக்கு ஏற்பாடுகள்">Lighting Arrangements</span>
+          </label>
+
+          <label class="check-option">
+            <input type="checkbox" name="eventServices" value="Tent & Shamiana">
+            <span data-en="Tent & Shamiana" data-ta="பந்தல் மற்றும் ஷாமியானா">Tent & Shamiana</span>
+          </label>
+
+          <label class="check-option">
+            <input type="checkbox" name="eventServices" value="Chairs & Tables">
+            <span data-en="Chairs & Tables" data-ta="நாற்காலிகள் மற்றும் மேசைகள்">Chairs & Tables</span>
+          </label>
+
+          <label class="check-option">
+            <input type="checkbox" name="eventServices" value="Stage Setup">
+            <span data-en="Stage Setup" data-ta="மேடை அமைப்பு">Stage Setup</span>
+          </label>
+
+          <label class="check-option">
+            <input type="checkbox" name="eventServices" value="Venue Arrangements">
+            <span data-en="Venue Arrangements" data-ta="நிகழ்ச்சி இட ஏற்பாடுகள்">Venue Arrangements</span>
+          </label>
+
+          <label class="check-option">
+            <input type="checkbox" name="eventServices" value="Flower Decoration">
+            <span data-en="Flower Decoration" data-ta="மலர் அலங்காரம்">Flower Decoration</span>
+          </label>
+
+          <label class="check-option">
+            <input type="checkbox" name="eventServices" value="Invitation Printing">
+            <span data-en="Invitation Printing" data-ta="அழைப்பிதழ் அச்சிடுதல்">Invitation Printing</span>
+          </label>
+
+          <label class="check-option">
+            <input type="checkbox" name="eventServices" value="Return Gifts">
+            <span data-en="Return Gifts" data-ta="திரும்பப் பரிசுகள்">Return Gifts</span>
+          </label>
+
+        </div>
+      </div>
+
+      <textarea id="eNote"
+        data-placeholder-en="Additional Requirements"
+        data-placeholder-ta="கூடுதல் தேவைகள்"
+        placeholder="Additional Requirements"></textarea>
+
+      <button type="submit"
+        data-en="Send Event Enquiry"
+        data-ta="நிகழ்ச்சி விசாரணையை அனுப்பவும்">
+        Send Event Enquiry
+      </button>
+
     </form>
   </div>
+
 </section>
+
+<!-- FOOTER -->
 
 <footer>
   <strong>ZYRA CATERINGS & EVENTS</strong><br>
-  <span data-en="Your Function, Our Service." data-ta="உங்கள் நிகழ்ச்சி, எங்கள் சேவை.">Your Function, Our Service.</span><br>
+
+  <span data-en="Your Function, Our Service."
+        data-ta="உங்கள் நிகழ்ச்சி, எங்கள் சேவை.">
+    Your Function, Our Service.
+  </span><br>
+
   Ramachandrapuram, Srivilliputhur<br>
+
   Instagram: @zyra_caterings_events<br>
-  <span data-en="Founder" data-ta="நிறுவனர்">Founder</span> <strong>Sakthi</strong>
-  <br>© 2026 Zyra Caterings & Events. All Rights Reserved.
+
+  <span data-en="Founder" data-ta="நிறுவனர்">Founder</span>
+  <strong>Sakthi</strong><br>
+
+  © 2026 Zyra Caterings & Events. All Rights Reserved.
 </footer>
 
 <script>
@@ -414,10 +748,17 @@ let currentLang = "en";
 
 function toggleLanguage() {
   currentLang = currentLang === "en" ? "ta" : "en";
+
   document.body.classList.toggle("tamil", currentLang === "ta");
 
-  document.querySelectorAll("[data-en]").forEach(el => {
+  document.querySelectorAll("[data-en][data-ta]").forEach(el => {
     el.textContent = el.getAttribute("data-" + currentLang);
+  });
+
+  document.querySelectorAll("[data-placeholder-en]").forEach(el => {
+    el.placeholder = el.getAttribute(
+      "data-placeholder-" + currentLang
+    );
   });
 
   document.getElementById("langBtn").textContent =
@@ -426,38 +767,81 @@ function toggleLanguage() {
   document.documentElement.lang = currentLang;
 }
 
-function sendCatering(e) {
-  e.preventDefault();
+function sendCatering(event) {
+  event.preventDefault();
 
-  const msg =
+  const name = document.getElementById("cName").value;
+  const phone = document.getElementById("cPhone").value;
+  const type = document.getElementById("cType").value;
+  const date = document.getElementById("cDate").value;
+  const guests = document.getElementById("cGuests").value;
+  const location = document.getElementById("cLocation").value;
+  const service = document.getElementById("cService").value;
+  const note = document.getElementById("cNote").value;
+
+  const message =
 `ZYRA CATERINGS - CATERING ENQUIRY
-Name: ${cName.value}
-Mobile: ${cPhone.value}
-Event: ${cType.value}
-Date: ${cDate.value}
-Guests: ${cGuests.value}
-Location: ${cLocation.value}
-Service: ${cService.value}
-Requirements: ${cNote.value}`;
 
-  window.open("https://wa.me/919952625077?text=" + encodeURIComponent(msg), "_blank");
+Name: ${name}
+Mobile: ${phone}
+Event: ${type}
+Date: ${date}
+Guests: ${guests}
+Location: ${location}
+Service: ${service}
+Additional Requirements: ${note}`;
+
+  const url = "https://wa.me/919952625077?text=" +
+    encodeURIComponent(message);
+
+  window.open(url, "_blank");
 }
 
-function sendEvent(e) {
-  e.preventDefault();
+function sendEvent(event) {
+  event.preventDefault();
 
-  const msg =
+  const name = document.getElementById("eName").value;
+  const phone = document.getElementById("ePhone").value;
+  const size = document.getElementById("eSize").value;
+  const type = document.getElementById("eType").value;
+  const date = document.getElementById("eDate").value;
+  const guests = document.getElementById("eGuests").value;
+  const location = document.getElementById("eLocation").value;
+  const note = document.getElementById("eNote").value;
+
+  const selectedServices = Array.from(
+    document.querySelectorAll('input[name="eventServices"]:checked')
+  ).map(item => item.value);
+
+  if (selectedServices.length === 0) {
+    alert(
+      currentLang === "ta"
+      ? "குறைந்தது ஒரு சேவையையாவது தேர்வு செய்யவும்."
+      : "Please select at least one service."
+    );
+    return;
+  }
+
+  const message =
 `ZYRA EVENTS - EVENT MANAGEMENT ENQUIRY
-Name: ${eName.value}
-Mobile: ${ePhone.value}
-Event: ${eType.value}
-Date: ${eDate.value}
-Guests: ${eGuests.value}
-Location: ${eLocation.value}
-Services Required: ${eServices.value}
-Requirements: ${eNote.value}`;
 
-  window.open("https://wa.me/919952625077?text=" + encodeURIComponent(msg), "_blank");
+Name: ${name}
+Mobile: ${phone}
+Event Size: ${size}
+Event Type: ${type}
+Date: ${date}
+Guests: ${guests}
+Location: ${location}
+
+Services Required:
+${selectedServices.map(service => "- " + service).join("\n")}
+
+Additional Requirements: ${note}`;
+
+  const url = "https://wa.me/919952625077?text=" +
+    encodeURIComponent(message);
+
+  window.open(url, "_blank");
 }
 </script>
 
